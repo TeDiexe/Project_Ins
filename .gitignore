@@ -1,0 +1,19 @@
+# Godot 4
+.godot/
+*.translation
+
+# .NET / C#
+.mono/
+data_***iros/
+bin/
+obj/
+*.user
+*.csproj.user
+*.sln.ide/
+
+# Eksporty i sekrety
+build/
+*.exe
+*.pck
+.env
+*.local.json
